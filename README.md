@@ -2,11 +2,11 @@
 
 Small web app to **collect public page text** from sites you're allowed to access. Give a **start URL** — it discovers candidate pages (sitemap and/or crawl), filters noisy paths, respects **`robots.txt`**, and exports selected pages as **JSON** (title + plain text per URL).
 
-**Status:** stable · **Project age:** started March 2026 · **Stack:** FastAPI · Python 3.12+ · [PolyForm Noncommercial](LICENSE)
+**Status:** stable · **Project age:** started March 2026 · **Stack:** FastAPI · Python 3.12+ · [Apache-2.0](LICENSE)
 
 [![CI](https://github.com/Airuxn/scrape-portal/actions/workflows/ci.yml/badge.svg)](https://github.com/Airuxn/scrape-portal/actions/workflows/ci.yml)
 [![codecov](https://codecov.io/gh/Airuxn/scrape-portal/branch/main/graph/badge.svg)](https://codecov.io/gh/Airuxn/scrape-portal)
-[![License: PolyForm Noncommercial](https://img.shields.io/badge/license-PolyForm%20Noncommercial-blue)](LICENSE)
+[![License: Apache-2.0](https://img.shields.io/badge/license-Apache--2.0-blue)](LICENSE)
 
 **Quality:** CI (Ruff, pip-audit, full unit-test suite) · Codecov · CodeQL · Dependabot · Vercel waits for CI + CodeQL before production and preview deploys
 
@@ -131,7 +131,10 @@ See [SECURITY.md](SECURITY.md) for the security model, daily quota, and reportin
 
 ## 📄 License
 
-This project is licensed under the [PolyForm Noncommercial License 1.0.0](https://polyformproject.org/licenses/noncommercial/1.0.0) — see the [LICENSE](LICENSE) file for details. You may use, study and modify it for personal, educational and research purposes; commercial use is not permitted.
+Licensed under the **[Apache License, Version 2.0](LICENSE)**. Commercial use and forks are
+allowed. Redistributions must include [LICENSE](LICENSE) and [NOTICE](NOTICE) (copyright and
+**Airuxn** attribution). Link to this repository in docs or credits; see [CITATION.cff](CITATION.cff)
+for academic citation.
 
 Use only on sites and data you're **allowed** to scrape (terms, contract, law).
 
